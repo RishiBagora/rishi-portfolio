@@ -2,12 +2,22 @@ import { motion } from "framer-motion";
 import { a } from "framer-motion/client";
 
 const projects = [
-  {
-    title: "Arco Creative Studio",
-    category: "Agency Website",
+
+    {
+    title: "Wax Tales - HomeCrafted Candles",
+    category: "Conversational E-Commerce Store",
     year: "2026",
-    image: "/images/arcomockup.png",
-    url:"https://arcocreativestudio.vercel.app"
+    image:
+      "/images/waxtalesmockup.png",
+      url:"https://waxtales.vercel.app"
+  },
+  {
+    title: "Glim Gloss - Customised Candles Store",
+    category: "Conversational E-Commerce Store",
+    year: "2026",
+    image:
+      "/images/glimglossmockup.png",
+      url:"https://glimglosscandle.com"
   },
   {
     title: "Hotel Bhakti",
@@ -15,6 +25,20 @@ const projects = [
     year: "2025",
     image: "/images/bhaktimockup.png",
     url:"https://hotelbhaktipalace.vercel.app"
+  },
+  {
+    title: "Aamdani By Saday",
+    category: "Initiative By Saday Foundation",
+    year: "2026",
+    image: "/images/aamdanimockup.png",
+    url:"https://aamdanibysaday.com"
+  },
+  {
+    title: "Arco Creative Studio",
+    category: "Agency Website",
+    year: "2026",
+    image: "/images/arcomockup.png",
+    url:"https://arcocreativestudio.vercel.app"
   },
   {
     title: "Note Pad",

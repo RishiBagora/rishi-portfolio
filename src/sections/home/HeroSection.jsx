@@ -94,7 +94,7 @@ const HeroSection = () => {
                     </p>
 
                     <div className="hidden md:block text-sm uppercase tracking-widest opacity-40">
-                        Based in India <br /> Available for 2026
+                        Based in India <br /> Available for 2027
                     </div>
                 </div>
             </div>

@@ -1,17 +1,19 @@
 import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
+
 import { a } from "framer-motion/client";
+
 
 const projects = [
   {
     id: 1,
-    title: "Arco Creative Studio",
-    category: "Agency Website",
+    title: "Wax Tales - HomeCrafted Candles",
+    category: "Conversational E-Commerce Store",
     year: "2026",
     image:
-      "/images/arcomockup.png",
-      url:"https://arcocreativestudio.vercel.app"
+      "/images/waxtalesmockup.png",
+      url:"https://waxtales.vercel.app"
 
   },
   {
@@ -21,16 +23,16 @@ const projects = [
     year: "2025",
     image:
       "/images/bhaktimockup.png",
-      url:"https://hotelbhaktipalace.vercel.app"
+      url:"https://hotelbhakti.com"
   },
   {
     id: 3,
-    title: "Note Pad",
-    category: "Practice Project",
-    year: "2025",
+    title: "Glim Gloss - Customised Candles Store",
+    category: "Conversational E-Commerce Store",
+    year: "2026",
     image:
-      "/images/notepadmockup.png",
-      url:"https://dulcet-centaur-a59b7b.netlify.app/"
+      "/images/glimglossmockup.png",
+      url:"https://glimglosscandle.com"
   },
 ];
 
@@ -71,7 +73,7 @@ const FeaturedWork = () => {
       document.removeEventListener("mousemove", handleLeaveSection);
   }, []);
 
-  return (
+    return (
     <section
       ref={containerRef}
       className="relative py-32 md:py-48 overflow-hidden transition-colors duration-500"
@@ -83,8 +85,7 @@ const FeaturedWork = () => {
             Selected Work
           </h2>
           <span className="hidden md:block text-xs uppercase opacity-40">
-            © 2024—2026
-          </span>
+            © 2024—2027</span>
         </div>
 
         <div className="relative border-t border-current/10">

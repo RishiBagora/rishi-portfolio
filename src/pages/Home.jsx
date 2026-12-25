@@ -1,7 +1,7 @@
 import CapabilitiesPreview from "../sections/home/CapabilitiesPreview";
 import CTASection from "../sections/home/CTASection";
 import FeaturedWork from "../sections/home/FeaturedWork";
-import HeroSection from "../sections/home/HeroSectiom";
+import HeroSection from "../sections/home/HeroSection";
 import IntroStatement from "../sections/home/IntroStatement";
 
 const Home = () => {
