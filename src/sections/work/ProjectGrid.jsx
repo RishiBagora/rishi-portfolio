@@ -21,7 +21,7 @@ const projects = [
   },
   {
     title: "Hotel Bhakti",
-    category: "Under Development",
+    category: "Hotel Website",
     year: "2025",
     image: "/images/bhaktimockup.png",
     url:"https://hotelbhaktipalace.vercel.app"

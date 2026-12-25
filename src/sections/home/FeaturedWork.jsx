@@ -19,7 +19,7 @@ const projects = [
   {
     id: 2,
     title: "Hotel Bhakti",
-    category: "(Under Developement)  Hotel Website",
+    category: "Hotel Website",
     year: "2025",
     image:
       "/images/bhaktimockup.png",
